@@ -17,8 +17,10 @@
 * Users can undo their actions
 * Utilization of Amazon S3 to "replay" games
 * Travis ci test case coverage for majority of code
-
-## Upcoming Features:
 * Notification system to player who is under attack
 * In-game credit system that users can "purchase" credits to be used for purchasing undo actions, buy cards, pass credits to other players, or purchase other add-ons
 * JavaDocs and Class Diagrams to be generated
+
+## Upcoming Features:
+* Telegram chatbot functionality
+* Turn timer that will move on to next player after 30 seconds
